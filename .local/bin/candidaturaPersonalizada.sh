@@ -261,8 +261,8 @@ vim "$OFERTA_FILE"
 
 # ---------------- CV Y CARTA ----------------
 
-copy_and_open_document "$CV_ODT_PATH" "$DEST_DIR/$CV_DEST_NAME" "el CV base"
-copy_and_open_document "$COVER_LETTER_PATH" "$DEST_DIR/$COVER_DEST_NAME" "la carta de presentación base"
+# copy_and_open_document "$CV_ODT_PATH" "$DEST_DIR/$CV_DEST_NAME" "el CV base"
+# copy_and_open_document "$COVER_LETTER_PATH" "$DEST_DIR/$COVER_DEST_NAME" "la carta de presentación base"
 
 # ---------------- ABRIR CARPETA ----------------
 

@@ -48,6 +48,8 @@ alias yt="yt-dlp -ic "
 
 alias silencios="auto-editor --frame-rate 30 --open --smooth 0.2s,0.1s --export kdenlive "
 
+alias op="opencode"
+
 
 # Useful aliases
 #alias gs="git status "
