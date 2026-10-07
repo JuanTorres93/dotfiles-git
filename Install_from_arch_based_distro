@@ -55,7 +55,7 @@ vim -c "PluginInstall" -c "norm ZQ" -c "norm ZQ"
 rm $HOME/.bash_profile
 
 # Git configuration
-git config --global user.email "juan93git@gmail.com"
+git config --global user.email "JuanTorresNavarro93@gmail.com"
 git config --global user.name "Juan Torres"
 
 # Recompile xmonad
