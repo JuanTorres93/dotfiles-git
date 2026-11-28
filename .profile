@@ -11,12 +11,6 @@ xset -b
 numlockx on
 xsetroot -cursor_name left_ptr
 
-# Launch odoo
-cd ~/hdd/Improvement\ engineer/ && docker-compose up -d &
-# Return terminal to default path
-cd ~
-
-export BOT_ADDRESS='local_ip'
 
 export PATH=$PATH:$HOME/.local/bin:$HOME/.emacs.d/bin
 export EDITOR=vim
