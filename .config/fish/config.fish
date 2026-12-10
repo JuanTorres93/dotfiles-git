@@ -83,7 +83,7 @@ if status is-interactive
   alias heaviestDirs="du -ah | sort -hr | head -n 20"
   
   # Limpiar paquetes huérfanos
-  alias cleanup="sudo pacman -Rns (pacman -Qtdq)"
+  alias cleanup="sudo pacman -Rns (pacman -Qtdq) && sudo journalctl --vacuum-time=7d && sudo journalctl --vacuum-time=7d && sudo journalctl --vacuum-time=7d && yay -Sc"
   
   alias listServices="systemctl list-units --type=service"
 end
