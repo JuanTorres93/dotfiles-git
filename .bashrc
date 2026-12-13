@@ -34,7 +34,8 @@ alias la='exa -la --color=auto'
 #alias ll='ls -lh --color=auto'  
 #alias la='ls -lhA --color=auto'  
 
-alias testGodot="watchexec -c -e gd,tscn -- godot --headless --path . -s res://addons/gdUnit4/bin/GdUnitCmdTool.gd -a res://test --ignoreHeadlessMode -c"
+alias testGodot="watchexec -c -e gd,tscn -- godot --path . -s res://addons/gdUnit4/bin/GdUnitCmdTool.gd -a res://test -c"
+
 
 alias diff='diff --color=auto'  
 alias ..='cd ..'  

@@ -42,7 +42,7 @@ if status is-interactive
   alias ll="exa -lgh --color=auto"
   alias la="exa -la --color=auto"
 
-  alias testGodot="watchexec -c -e gd,tscn -- godot --headless --path . -s res://addons/gdUnit4/bin/GdUnitCmdTool.gd -a res://test --ignoreHeadlessMode -c"
+  alias testGodot="watchexec -c -e gd,tscn -- godot --path . -s res://addons/gdUnit4/bin/GdUnitCmdTool.gd -a res://test -c"
 
   # Agregando flags
   alias ..="cd .."
